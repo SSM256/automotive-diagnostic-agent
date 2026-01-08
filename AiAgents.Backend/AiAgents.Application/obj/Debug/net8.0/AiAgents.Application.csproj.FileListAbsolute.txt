@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\bin\Debug\net8.0\AiAgents.Application.deps.json
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\bin\Debug\net8.0\AiAgents.Application.dll
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\bin\Debug\net8.0\AiAgents.Application.pdb
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\bin\Debug\net8.0\AiAgents.Domain.dll
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\bin\Debug\net8.0\AiAgents.Domain.pdb
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\obj\Debug\net8.0\AiAgents.Application.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\obj\Debug\net8.0\AiAgents.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\obj\Debug\net8.0\AiAgents.Application.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\obj\Debug\net8.0\AiAgents.Application.AssemblyInfo.cs
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\obj\Debug\net8.0\AiAgents.Application.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\obj\Debug\net8.0\AiAgents.56D93987.Up2Date
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\obj\Debug\net8.0\AiAgents.Application.dll
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\obj\Debug\net8.0\refint\AiAgents.Application.dll
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\obj\Debug\net8.0\AiAgents.Application.pdb
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Application\obj\Debug\net8.0\ref\AiAgents.Application.dll

@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.vehicleagent.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|solutionrelative:aiagents.vehicleagent.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.vehicleagent.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|solutionrelative:aiagents.vehicleagent.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC25752C-A51B-4600-B567-035A4176B064}|AiAgents.Infrastructure\\AiAgents.Infrastructure.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.infrastructure\\aiagents.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CC25752C-A51B-4600-B567-035A4176B064}|AiAgents.Infrastructure\\AiAgents.Infrastructure.csproj|solutionrelative:aiagents.infrastructure\\aiagents.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC25752C-A51B-4600-B567-035A4176B064}|AiAgents.Infrastructure\\AiAgents.Infrastructure.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC25752C-A51B-4600-B567-035A4176B064}|AiAgents.Infrastructure\\AiAgents.Infrastructure.csproj|solutionrelative:aiagents.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.vehicleagent.web\\backgroundservices\\diagnosisagentworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|solutionrelative:aiagents.vehicleagent.web\\backgroundservices\\diagnosisagentworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.vehicleagent.web\\controllers\\diagnosiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|solutionrelative:aiagents.vehicleagent.web\\controllers\\diagnosiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.vehicleagent.web\\mapping\\dtomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|solutionrelative:aiagents.vehicleagent.web\\mapping\\dtomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.vehicleagent.web\\dtos\\agentstatusresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|solutionrelative:aiagents.vehicleagent.web\\dtos\\agentstatusresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.vehicleagent.web\\dtos\\diagnosiscaseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|solutionrelative:aiagents.vehicleagent.web\\dtos\\diagnosiscaseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.vehicleagent.web\\dtos\\submitsymptomsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|solutionrelative:aiagents.vehicleagent.web\\dtos\\submitsymptomsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.vehicleagent.web\\dtos\\submitsymptomsrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|solutionrelative:aiagents.vehicleagent.web\\dtos\\submitsymptomsrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.vehicleagent.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|solutionrelative:aiagents.vehicleagent.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|c:\\users\\hp\\desktop\\agent\\aiagents.backend\\aiagents.vehicleagent.web\\aiagents.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0234244B-F49F-4CA0-8948-127C63A4A6DE}|AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj|solutionrelative:aiagents.vehicleagent.web\\aiagents.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AiAgents.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.Infrastructure\\AiAgents.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "AiAgents.Infrastructure\\AiAgents.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.Infrastructure\\AiAgents.Infrastructure.csproj",
+              "RelativeToolTip": "AiAgents.Infrastructure\\AiAgents.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-07T18:57:22.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "AiAgents.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "AiAgents.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T18:57:00.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\Program.cs",
+              "RelativeDocumentMoniker": "AiAgents.VehicleAgent.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\Program.cs",
+              "RelativeToolTip": "AiAgents.VehicleAgent.Web\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:24:47.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "AiAgents.VehicleAgent.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\appsettings.json",
+              "RelativeToolTip": "AiAgents.VehicleAgent.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-07T14:21:52.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DtoMapper.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\Mapping\\DtoMapper.cs",
+              "RelativeDocumentMoniker": "AiAgents.VehicleAgent.Web\\Mapping\\DtoMapper.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\Mapping\\DtoMapper.cs",
+              "RelativeToolTip": "AiAgents.VehicleAgent.Web\\Mapping\\DtoMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:20:27.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DiagnosisAgentWorker.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\BackgroundServices\\DiagnosisAgentWorker.cs",
+              "RelativeDocumentMoniker": "AiAgents.VehicleAgent.Web\\BackgroundServices\\DiagnosisAgentWorker.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\BackgroundServices\\DiagnosisAgentWorker.cs",
+              "RelativeToolTip": "AiAgents.VehicleAgent.Web\\BackgroundServices\\DiagnosisAgentWorker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:20:01.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AgentStatusResponse.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\DTOs\\AgentStatusResponse.cs",
+              "RelativeDocumentMoniker": "AiAgents.VehicleAgent.Web\\DTOs\\AgentStatusResponse.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\DTOs\\AgentStatusResponse.cs",
+              "RelativeToolTip": "AiAgents.VehicleAgent.Web\\DTOs\\AgentStatusResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:18:53.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DiagnosisCaseResponse.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\DTOs\\DiagnosisCaseResponse.cs",
+              "RelativeDocumentMoniker": "AiAgents.VehicleAgent.Web\\DTOs\\DiagnosisCaseResponse.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\DTOs\\DiagnosisCaseResponse.cs",
+              "RelativeToolTip": "AiAgents.VehicleAgent.Web\\DTOs\\DiagnosisCaseResponse.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA7wCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:18:42.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SubmitSymptomsResponse.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\DTOs\\SubmitSymptomsResponse.cs",
+              "RelativeDocumentMoniker": "AiAgents.VehicleAgent.Web\\DTOs\\SubmitSymptomsResponse.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\DTOs\\SubmitSymptomsResponse.cs",
+              "RelativeToolTip": "AiAgents.VehicleAgent.Web\\DTOs\\SubmitSymptomsResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:18:26.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SubmitSymptomsRequest.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\DTOs\\SubmitSymptomsRequest.cs",
+              "RelativeDocumentMoniker": "AiAgents.VehicleAgent.Web\\DTOs\\SubmitSymptomsRequest.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\DTOs\\SubmitSymptomsRequest.cs",
+              "RelativeToolTip": "AiAgents.VehicleAgent.Web\\DTOs\\SubmitSymptomsRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:18:12.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AiAgents.Web",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj",
+              "RelativeDocumentMoniker": "AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj",
+              "RelativeToolTip": "AiAgents.VehicleAgent.Web\\AiAgents.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-07T14:17:12.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DiagnosisController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\Controllers\\DiagnosisController.cs",
+              "RelativeDocumentMoniker": "AiAgents.VehicleAgent.Web\\Controllers\\DiagnosisController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\Controllers\\DiagnosisController.cs",
+              "RelativeToolTip": "AiAgents.VehicleAgent.Web\\Controllers\\DiagnosisController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowIMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:17:37.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AiAgents.VehicleAgent.Web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.VehicleAgent.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AiAgents.VehicleAgent.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-07T14:12:37.981Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

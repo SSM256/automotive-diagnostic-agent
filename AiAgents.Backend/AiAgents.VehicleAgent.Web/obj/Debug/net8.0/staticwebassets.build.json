@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "5r0hyjsgZ/kNIqUQV6AMOQMcSjOE0oij6uCA8GXDlLo=",
+  "Source": "AiAgents.Web",
+  "BasePath": "_content/AiAgents.Web",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

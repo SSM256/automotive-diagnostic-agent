@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "qOXTZXXaxIA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hp\\Desktop\\Agent\\AiAgents.Backend\\AiAgents.Infrastructure\\AiAgents.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

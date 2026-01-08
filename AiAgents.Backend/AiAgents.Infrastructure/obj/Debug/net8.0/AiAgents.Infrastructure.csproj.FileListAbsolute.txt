@@ -1,0 +1,17 @@
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\bin\Debug\net8.0\AiAgents.Infrastructure.deps.json
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\bin\Debug\net8.0\AiAgents.Infrastructure.dll
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\bin\Debug\net8.0\AiAgents.Infrastructure.pdb
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\bin\Debug\net8.0\AiAgents.Application.dll
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\bin\Debug\net8.0\AiAgents.Domain.dll
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\bin\Debug\net8.0\AiAgents.Application.pdb
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\bin\Debug\net8.0\AiAgents.Domain.pdb
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\obj\Debug\net8.0\AiAgents.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\obj\Debug\net8.0\AiAgents.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\obj\Debug\net8.0\AiAgents.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\obj\Debug\net8.0\AiAgents.Infrastructure.AssemblyInfo.cs
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\obj\Debug\net8.0\AiAgents.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\obj\Debug\net8.0\AiAgents.23A0B222.Up2Date
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\obj\Debug\net8.0\AiAgents.Infrastructure.dll
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\obj\Debug\net8.0\refint\AiAgents.Infrastructure.dll
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\obj\Debug\net8.0\AiAgents.Infrastructure.pdb
+C:\Users\hp\Desktop\Agent\AiAgents.Backend\AiAgents.Infrastructure\obj\Debug\net8.0\ref\AiAgents.Infrastructure.dll
